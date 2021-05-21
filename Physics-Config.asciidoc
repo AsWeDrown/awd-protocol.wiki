@@ -33,13 +33,13 @@ playerBaseHorMs::
 
 
 
-baseEntityPlayerWidth::
+baseEntityPlayerW::
 
 Базовая ширина моделек существ типа `EntityPlayer`, _в тайлах_.
 
 
 
 
-baseEntityPlayerHeight::
+baseEntityPlayerH::
 
 Базовая высота моделек существ типа `EntityPlayer`, _в тайлах_.
