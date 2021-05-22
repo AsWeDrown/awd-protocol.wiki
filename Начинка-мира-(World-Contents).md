@@ -65,3 +65,28 @@
 
 ---
 
+
+
+
+## SubmarineBodyMetalCountourRight
+
+### Tile ID: `5` — RGB: `#9a9a9a`
+
+Твёрдый тайл (solid).
+
+**Текстура:** металлический корпус подлодки; контур справа.
+
+---
+
+
+
+
+## SubmarineBodyMetalCountourNone
+
+### Tile ID: `6` — RGB: `#b5b5b5`
+
+Твёрдый тайл (solid).
+
+**Текстура:** металлический корпус подлодки; без контура.
+
+---
