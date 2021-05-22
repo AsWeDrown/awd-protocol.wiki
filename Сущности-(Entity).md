@@ -5,7 +5,7 @@
 
 ## EntityPlayer
 
-### Entity Type: 1
+### Entity Type: `1`
 
 Игрок.
 
