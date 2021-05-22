@@ -5,7 +5,7 @@
 
 ## Void
 
-### Tile ID: 0 — RGB: `#ffffff`
+### Tile ID: `0` — RGB: `#ffffff`
 
 Пустота. Не имеет физики и возможных взаимодействий.
 
@@ -18,7 +18,7 @@
 
 ## SubmarineBodyMetalCountourFull
 
-### Tile ID: 1 — RGB: `#000000`
+### Tile ID: `1` — RGB: `#000000`
 
 Твёрдый тайл (solid).
 
@@ -31,7 +31,7 @@
 
 ## SubmarineBodyMetalCountourTop
 
-### Tile ID: 2 — RGB: `#4a4a4a`
+### Tile ID: `2` — RGB: `#4a4a4a`
 
 Твёрдый тайл (solid).
 
@@ -44,7 +44,7 @@
 
 ## SubmarineBodyMetalCountourLeft
 
-### Tile ID: 3 — RGB: `#636363`
+### Tile ID: `3` — RGB: `#636363`
 
 Твёрдый тайл (solid).
 
@@ -57,11 +57,11 @@
 
 ## SubmarineBodyMetalCountourBottom
 
-### Tile ID: 3 — RGB: `#7e7e7e`
+### Tile ID: `4` — RGB: `#7e7e7e`
 
 Твёрдый тайл (solid).
 
-**Текстура:** металлический корпус подлодки; контур слева.
+**Текстура:** металлический корпус подлодки; контур снизу.
 
 ---
 
