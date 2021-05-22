@@ -1,4 +1,9 @@
-# EntityPlayer
+# Описание всех существ в игре
+
+
+
+
+## EntityPlayer
 
 ### Entity Type: 1
 
