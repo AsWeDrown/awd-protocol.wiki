@@ -5,7 +5,7 @@
 
 ## Void
 
-### Tile ID: `0` — RGB: `#ffffff`
+### Tile ID: `0` — RGB: `#ffffff` — Handler: `VoidHandler`
 
 Пустота. Не имеет физики и возможных взаимодействий.
 
@@ -18,7 +18,7 @@
 
 ## SubmarineBodyMetalContourFull
 
-### Tile ID: `1` — RGB: `#000000`
+### Tile ID: `1` — RGB: `#000000` — Handler: `SolidHandler`
 
 Твёрдый тайл (solid).
 
@@ -31,7 +31,7 @@
 
 ## SubmarineBodyMetalContourTop
 
-### Tile ID: `2` — RGB: `#4a4a4a`
+### Tile ID: `2` — RGB: `#4a4a4a` — Handler: `SolidHandler`
 
 Твёрдый тайл (solid).
 
@@ -44,7 +44,7 @@
 
 ## SubmarineBodyMetalContourLeft
 
-### Tile ID: `3` — RGB: `#636363`
+### Tile ID: `3` — RGB: `#636363` — Handler: `SolidHandler`
 
 Твёрдый тайл (solid).
 
@@ -57,7 +57,7 @@
 
 ## SubmarineBodyMetalContourBottom
 
-### Tile ID: `4` — RGB: `#7e7e7e`
+### Tile ID: `4` — RGB: `#7e7e7e` — Handler: `SolidHandler`
 
 Твёрдый тайл (solid).
 
@@ -70,7 +70,7 @@
 
 ## SubmarineBodyMetalContourRight
 
-### Tile ID: `5` — RGB: `#9a9a9a`
+### Tile ID: `5` — RGB: `#9a9a9a` — Handler: `SolidHandler`
 
 Твёрдый тайл (solid).
 
@@ -83,7 +83,7 @@
 
 ## SubmarineBodyMetalContourNone
 
-### Tile ID: `6` — RGB: `#b5b5b5`
+### Tile ID: `6` — RGB: `#b5b5b5` — Handler: `SolidHandler`
 
 Твёрдый тайл (solid).
 
