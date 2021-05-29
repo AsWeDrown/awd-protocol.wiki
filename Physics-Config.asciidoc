@@ -61,3 +61,10 @@ baseEntityPlayerW::
 baseEntityPlayerH::
 
 Базовая высота моделек существ типа `EntityPlayer`, _в тайлах_.
+
+
+
+
+freeFallAcce::
+
+Ускорение свободного падения (в тайлах/тик²)
