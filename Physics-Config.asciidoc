@@ -51,6 +51,13 @@ playerBaseHorMs::
 
 
 
+baseEntityPlayerClimbSpeed::
+
+Базовая скорость передвижения игроков по вертикали (по лестнице), _в тайлах в тик_.
+
+
+
+
 baseEntityPlayerW::
 
 Базовая ширина моделек существ типа `EntityPlayer`, _в тайлах_.
