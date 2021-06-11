@@ -96,7 +96,7 @@
 
 ## StandardMetalLadder
 
-### Tile ID: `7` — RGB: `#975c27` — Handler: `LadderHandler`
+### Tile ID: `7` — RGB: `#865e3a` — Handler: `LadderHandler`
 
 Вертикальная лестница. Можно проходить насквозь. Можно использовать для перемещения по вертикали (карабкаться вверх).
 
