@@ -16,7 +16,7 @@
 
 
 
-## SubmarineBodyMetalContourFull
+## (deprecated) ~~SubmarineBodyMetalContourFull~~
 
 ### Tile ID: `1` — RGB: `#000000` — Handler: `SolidHandler`
 
@@ -29,7 +29,7 @@
 
 
 
-## SubmarineBodyMetalContourTop
+## (deprecated) ~~SubmarineBodyMetalContourTop~~
 
 ### Tile ID: `2` — RGB: `#4a4a4a` — Handler: `SolidHandler`
 
@@ -42,7 +42,7 @@
 
 
 
-## SubmarineBodyMetalContourLeft
+## (deprecated) ~~SubmarineBodyMetalContourLeft~~
 
 ### Tile ID: `3` — RGB: `#636363` — Handler: `SolidHandler`
 
@@ -55,7 +55,7 @@
 
 
 
-## SubmarineBodyMetalContourBottom
+## (deprecated) ~~SubmarineBodyMetalContourBottom~~
 
 ### Tile ID: `4` — RGB: `#7e7e7e` — Handler: `SolidHandler`
 
@@ -68,7 +68,7 @@
 
 
 
-## SubmarineBodyMetalContourRight
+## (deprecated) ~~SubmarineBodyMetalContourRight~~
 
 ### Tile ID: `5` — RGB: `#9a9a9a` — Handler: `SolidHandler`
 
