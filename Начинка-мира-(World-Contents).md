@@ -122,7 +122,7 @@
 
 ## BedRight
 
-### Tile ID: `9` — RGB: `#84659c` — Handler: `VoidHandler`
+### Tile ID: `9` — RGB: `#9a78b4` — Handler: `VoidHandler`
 
 Койка (декорация).
 
