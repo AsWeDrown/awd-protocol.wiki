@@ -395,4 +395,13 @@
 
 
 
+## PressurePlate
+
+### Tile ID: `30` — RGB: `#ae6faa` — Handler: `VoidHandler`
+
+Нажимная плита.
+
+**Текстура:** серебристая нажимная плита на фоне металлического фона подлодки *(SubmarineInsideMetal)*.
+
+---
 
