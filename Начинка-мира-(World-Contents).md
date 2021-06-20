@@ -317,7 +317,7 @@
 
 ## LockerFallen3
 
-### Tile ID: `24` — RGB: `#ce93bf` — Handler: `VoidHandler`
+### Tile ID: `24` — RGB: `#43746e` — Handler: `VoidHandler`
 
 Шкаф. Можно пройти.
 
