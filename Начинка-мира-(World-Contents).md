@@ -198,7 +198,7 @@
 
 ## HatchClosed
 
-### Tile ID: `15` — RGB: `#c9d95b` — Handler: `HatchHandler`
+### Tile ID: `15` — RGB: `#c9d95b` — Handler: `HatchClosedHandler`
 
 Люк, с которым можно взаимодействовать. Нельзя пройти насквозь.
 
@@ -211,7 +211,7 @@
 
 ## HatchOpen
 
-### Tile ID: `16` — RGB: `#d4d9b2` — Handler: `HatchHandler`
+### Tile ID: `16` — RGB: `#d4d9b2` — Handler: `HatchOpenHandler`
 
 Люк, с которым можно взаимодействовать. Можно пройти насквозь.
 
